@@ -1,0 +1,9 @@
+.idea/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pth
+.DS_Store
+Dataset/Training/
+Dataset/Testing/
+Dataset/*.zip

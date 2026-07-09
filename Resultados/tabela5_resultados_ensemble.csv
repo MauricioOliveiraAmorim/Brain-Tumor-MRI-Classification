@@ -1,0 +1,5 @@
+Modelo,Acuracia,Precisao,Recall,F1_Score
+DenseNet-169,0.9350,0.94,0.93,0.9338
+InceptionV3,0.9306,0.94,0.93,0.9292
+EfficientNet-V2-S,0.9038,0.89,0.89,0.9023
+Ensemble Top-3 (+TTA),0.9394,0.94,0.94,0.9382

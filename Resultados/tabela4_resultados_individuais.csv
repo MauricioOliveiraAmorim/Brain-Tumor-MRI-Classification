@@ -1,0 +1,11 @@
+Modelo,Variacao,Acuracia,Precisao,Recall,Macro_F1_Score
+MobileNetV3 Large,Baseline,0.88,0.89,0.88,0.88
+InceptionV3,Baseline,0.87,0.87,0.87,0.86
+DenseNet121,Baseline,0.93,0.94,0.93,0.93
+MobileNetV3 Large,Variacao 1,0.92,0.92,0.92,0.91
+InceptionV3,Variacao 1,0.93,0.93,0.93,0.92
+EfficientNetV2,Variacao 1,0.93,0.93,0.93,0.93
+MobileNetV3 Large,Variacao 2,0.87,0.87,0.87,0.87
+InceptionV3,Variacao 2,0.93,0.94,0.93,0.93
+EfficientNetV2,Variacao 2,0.93,0.93,0.93,0.93
+DenseNet169 (+TTA),Variacao 2,0.90,0.92,0.90,0.8979
