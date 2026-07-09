@@ -124,16 +124,6 @@ Rode os notebooks em `Modelos/` na ordem: `variacao_0_baseline` → `variacao_1`
 - scikit-learn (métricas), Matplotlib (visualizações)
 - Treinado localmente com CUDA (RTX 3060 12GB)
 
-## Citação
-
-Se este trabalho for útil para sua pesquisa, considere citar:
-
-```
-M. O. Amorim, G. C. Macêdo, and L. L. T. Rodrigues,
-"Application of Convolutional Neural Networks for Brain Tumor Classification in MRI Images,"
-Congresso Brasileiro de Engenharia Biomédica (CBEB), Fortaleza, 2026.
-```
-
 ## Licença
 
 Este projeto é disponibilizado para fins acadêmicos e educacionais.
